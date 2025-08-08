@@ -1,0 +1,78 @@
+/* Window Styles */
+.window {
+  margin-top:10.5%;
+  width: 100%;
+  height: 700px;
+  background: #fff;
+  border-radius: 8px;
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.3);
+  overflow: hidden;
+  position: relative;
+  display: flex;
+  flex-direction: column;
+}
+.google{
+  text-align: center;
+  font-size: 4rem !important;
+  position: relative;
+  top: -20%;
+}
+.inp1{
+  border-radius: 18px;
+  width: 50vw;
+  top: -20%;
+    position: relative;
+  outline: none;
+  border: 1px solid black;
+  padding: 1rem 1rem;
+  padding-left: 3rem;
+}
+.IGlass{
+  position: absolute;
+  top: 46.5%;
+  left: 26%;
+}
+.IMike{
+   position: absolute;
+  top: 46.5%;
+  right: 29%;
+}
+.ICamera{
+     position: absolute;
+  top: 46.5%;
+  right: 26.5%;
+}
+.contentArea {
+  flex: 1;
+  padding: 40px;
+  background: #fff;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  color: #3c4043;
+}
+
+.contentArea h2 {
+  margin-bottom: 16px;
+  font-size: 24px;
+  font-weight: 400;
+}
+
+.contentArea p {
+  font-size: 16px;
+  color: #5f6368;
+}
+
+/* Responsive Design */
+@media (max-width: 600px) {
+  .window {
+    width: 95%;
+    height: 90vh;
+    margin: 5vh 2.5%;
+  }
+  
+  .contentArea {
+    padding: 20px;
+  }
+}

@@ -1,0 +1,62 @@
+/* Tab Styles */
+.tab {
+  position: relative;
+  height: 32px;
+  min-width: 200px;
+  max-width: 240px;
+  background: #dee1e6;
+  border-radius: 8px 8px 0 0;
+  display: flex;
+  align-items: center;
+  padding: 0 12px;
+  cursor: pointer;
+  margin-right: 1px;
+  transition: all 0.2s ease;
+  overflow: hidden;
+}
+
+.tab.active {
+  background: #fff;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+}
+
+.tab:hover:not(.active) {
+  background: #e8eaed;
+}
+
+.tabTitle {
+  flex: 1;
+  font-size: 13px;
+  color: #3c4043;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  margin-right: 8px;
+}
+
+.tabClose {
+  width: 20px;
+  height: 20px;
+  border: none;
+  background: transparent;
+  border-radius: 10px;
+  font-size: 14px;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #5f6368;
+  transition: background-color 0.2s;
+}
+
+.tabClose:hover {
+  background: #e8eaed;
+}
+
+/* Responsive Design */
+@media (max-width: 600px) {
+  .tab {
+    min-width: 120px;
+    max-width: 140px;
+  }
+}

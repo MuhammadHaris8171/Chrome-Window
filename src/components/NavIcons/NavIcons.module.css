@@ -1,0 +1,45 @@
+/* Navigation Icons */
+.navIcons {
+  display: flex;
+  gap: 4px;
+  margin-right: -1%;
+}
+
+.navBtn {
+  width: 32px;
+  height: 32px;
+  /* scale: 1.5; */
+  border: none;
+  background: transparent;
+  border-radius: 16px;
+  font-size: 16px;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: background-color 0.2s;
+  color: #5f6368;
+}
+
+.navBtn:hover {
+  background: #e8eaed;
+}
+
+.navBtn.disabled {
+  color: #dadce0;
+  cursor: not-allowed;
+}
+.RefrestBtn{
+  scale: 0.8;
+  /* font-weight: 900; */
+}
+.navBtn.disabled:hover {
+  background: transparent;
+}
+
+/* Responsive Design */
+@media (max-width: 600px) {
+  .navIcons {
+    display: none;
+  }
+}

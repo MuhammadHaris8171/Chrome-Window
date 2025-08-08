@@ -1,0 +1,61 @@
+/* Action Icons */
+.actionIcons {
+  display: flex;
+  gap: 0px;
+}
+
+.actionBtn {
+  width: 32px;
+  height: 32px;
+  border: none;
+  background: transparent;
+  border-radius: 16px;
+  font-size: 1rem;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: background-color 0.2s;
+}
+
+.actionBtn:hover {
+  background: #e8eaed;
+}
+
+.actionBtn.menu {
+  font-size: 1rem;
+  /* border: 2px solid blue; */
+  /* margin-right: 0.2rem; */
+}
+.Extension{
+  /* border: 2px solid blue; */
+  /* margin-right: 1rem; */
+  position: relative;
+  left: -30%;
+  height: 50%;
+  padding-right: 1rem;
+  /* padding-left: 1rem; */
+  margin-top: 0.5rem;
+  border-right: 0.1rem solid black;
+  border-radius: 0%;
+}
+.profile{
+  position: relative;
+  left: -15%;
+  border: 1px solid white;
+  border-radius: 50%;
+}
+.Bookmark{
+  position: relative;
+  left: -45%;
+}
+.menu{
+  position: relative;
+  left: -10%;
+}
+/* Responsive Design */
+@media (max-width: 600px) {
+  .actionIcons {
+    gap: 2px;
+  }
+}
